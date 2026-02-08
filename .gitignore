@@ -1,0 +1,25 @@
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Build outputs
+build/
+dist/
+bin/
+obj/
+
+# Environment variables
+.env
+.env.local
+.env.*.local

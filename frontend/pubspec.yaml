@@ -1,0 +1,40 @@
+name: tarot_ai
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.1.0
+  flutter_markdown: ^0.6.17+3
+  provider: ^6.0.5
+  lottie: ^2.6.0
+  google_fonts: ^6.1.0
+  audioplayers: ^5.2.1
+  shared_preferences: ^2.2.2
+  shared_preferences_web: ^2.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21 # flutter_launcher_icons requires this
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

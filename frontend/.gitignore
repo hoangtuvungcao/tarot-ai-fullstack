@@ -1,0 +1,42 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Android
+android/**/generated/
+android/app/src/main/res/drawable-*/icon.png
+android/app/src/main/res/mipmap-*/ic_launcher*.png
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# iOS
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner/GeneratedPluginRegistrant.h
+ios/Runner/GeneratedPluginRegistrant.m
+/Pods
+/DerivedData
+*.moved-aside
+*.xcuserstate
+
+# Web
+/web/index.html.gz
+/web/main.dart.js
+/web/main.dart.js.map
+/web/main.dart.js.deps
+/web/main.dart.js.tar.gz
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+.history/
